@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>メッセージ</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fafafa;
+      color: #222;
+      font-family: "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+    }
+    p {
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-align: center;
+      padding: 0 16px;
+      background: linear-gradient(
+        90deg,
+        #ff0000, #ff9900, #ffee00, #33cc33,
+        #00ccff, #3366ff, #9933ff, #ff00cc, #ff0000
+      );
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+      animation: rainbow 3s linear infinite;
+      filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.8));
+    }
+    @keyframes rainbow {
+      to {
+        background-position: -200% center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <p>課題　終わりましたか？</p>
+</body>
+</html>
